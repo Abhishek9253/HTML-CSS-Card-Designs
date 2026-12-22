@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    background-color: #DCD9D4;
+    background-image: linear-gradient(to bottom, rgba(255,255,255,0.50) 0%, rgba(0,0,0,0.50) 100%), radial-gradient(at 50% 0%, rgba(255,255,255,0.10) 0%, rgba(0,0,0,0.50) 50%);
+    background-blend-mode: soft-light,screen;
+    display: flex;
+    justify-content: center;
+    align-items: center;            
+}
+.card{
+    height: 59%;
+    width: 60%;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+}
+.leftbox{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    gap: 50px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(77, 11, 77);
+    color: white;
+}
+.rightbox{
+    height: 100%;
+    width: 50%;
+}
+.rightbox img{
+    height: 100%;
+    width: 100%;
+}
+.heading{
+    width: 90%;
+    text-align: center;
+}
+.content{
+    width: 90%;
+    text-align: center;
+}
+.achievments{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.data{
+    font-weight: bold;
+}
+.value{
+    font-size: 12px;
+}
